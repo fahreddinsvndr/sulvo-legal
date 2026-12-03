@@ -2,7 +2,7 @@
 // visitor's language on first visit. Local only: no tracking, no third-party code.
 (function () {
   var KEY = "sulvo-legal-lang";
-  var CODES = ["en","tr","de","fr","es","pt","it","nl","pl","ru","uk","ar","hi","th","vi","id","ja","ko","zh-Hans","zh-Hant","sv","da","nb","fi"];
+  var CODES = ["en","tr","de","fr","es","pt","it","nl","pl","ru","uk","ar","hi","th","vi","id","ja","ko","zh-Hans","zh-Hant","sv","da","nb","fi","ms","ro","cs","hu","el","sk","hr","ca"];
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
   function detect() {
